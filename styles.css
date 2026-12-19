@@ -102,6 +102,12 @@ a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px;
 .steps li::before, .steps li:last-child::after { content: ""; position: absolute; top: -9px; left: 0; width: 1.5px; height: 17px; background: var(--red); transform: rotate(45deg); }
 .steps li:last-child::after { left: auto; right: 0; }
 .steps p { margin-top: .5rem; color: var(--soft); }
+.faq { margin-top: 2.5rem; border-top: 1.5px solid var(--ink); }
+.faq > div { display: grid; grid-template-columns: 1fr 1.6fr; gap: .6rem 2.5rem; padding: 1.6rem 0; border-bottom: 1px solid var(--line); }
+.faq p { color: var(--soft); }
+.faq a { color: var(--ink); white-space: nowrap; }
+.faq a:hover { color: var(--red); }
+:lang(ta) .faq a { white-space: normal; }
 .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 2rem; margin-top: 2.5rem; }
 .projects img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; margin-bottom: .75rem; }
 .about { display: grid; grid-template-columns: 1fr 1.3fr; gap: 2rem clamp(2rem, 6vw, 6rem); align-items: start; }
@@ -168,7 +174,7 @@ footer { padding-block: 3rem; }
   .building { height: auto; max-height: 80svh; }
   .building text { font-size: 17px; }
   .services { padding: 2.5rem 0 1rem; }
-  .who__row { grid-template-columns: 1fr; gap: .6rem; }
+  .who__row, .faq > div { grid-template-columns: 1fr; gap: .6rem; }
   .who__row .who__links { flex-flow: row wrap; gap: .2rem 1.5rem; }
   .who__links a { padding: .35rem 0; }
   .steps { grid-template-columns: 1fr 1fr; row-gap: 2.75rem; }
