@@ -131,6 +131,7 @@ a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px;
 .lists li, .ticks li { margin-top: .9rem; padding-left: 1.3rem; position: relative; }
 .lists li::before, .ticks li::before { content: ""; position: absolute; left: 0; top: .75em; width: .7rem; height: 1.5px; background: var(--red); }
 .note { margin-top: 1.5rem; color: var(--soft); }
+.how { padding-top: clamp(3rem, 6vw, 5rem); }
 .more { padding-block: clamp(3rem, 6vw, 5rem); }
 .more div { display: flex; flex-wrap: wrap; gap: .35rem 2rem; margin-top: 1rem; }
 .more a { padding: .4rem 0; }
